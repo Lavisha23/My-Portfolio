@@ -1,0 +1,45 @@
+#skill {
+  padding: 3rem 1rem;
+  max-width: 75rem;
+  margin: 0 auto;
+  color: rgb(10, 14, 78);
+}
+
+.educ, .title {
+  font-size: 3rem;
+  margin-bottom: 1.5rem;
+  text-align: center;
+}
+
+.education {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-bottom: 2rem;
+}
+
+.be, .pu, .sslc {
+  background-color: rgb(10, 14, 78);
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  text-align: center;
+}
+
+.skills-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+
+.skill-box {
+  background-color: rgb(10, 14, 78);
+  color: white;
+  padding: 1rem;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  text-align: center;
+}

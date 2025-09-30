@@ -1,0 +1,33 @@
+#projects {
+  padding: 3rem 1rem;
+  max-width: 75rem;
+  margin: 0 auto;
+  
+  text-align: center;
+  color: rgb(10, 14, 78);
+}
+#project-heading{
+    font-size: 3rem;
+}
+
+.project-container {
+  display: flex;
+  gap: 2rem;
+  flex-wrap: wrap;
+  justify-content: center;
+  margin-top: 2rem;
+}
+
+.project-card {
+  background-color: rgb(10, 14, 78);
+  color: white;
+  padding: 1.5rem;
+  border-radius: 10px;
+  flex: 1 1 250px;
+  text-align: center;
+  transition: transform 0.3s ease;
+}
+
+.project-card:hover {
+  transform: translateY(-5px);
+}
