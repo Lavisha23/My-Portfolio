@@ -1,39 +1,44 @@
-#intro{
-    height: 100hv;
-    width: 100vw;
-    max-width: 75rem;
-    margin: 0 auto;
-    overflow: hidden;
-    position: relative;
-    animation:backwards;
-    
-    
-  }
-.introContent{
-    
-    
-    font-size: 2rem;
-    font-weight: 700;
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    color: rgb(12, 54, 87);
-}
-.hello{
-    font-size: 5rem;
-    font-weight: 500;
-}
-.introName{
-    font-size:5rem ;
-    color: rgb(10, 14, 78);
-}
-.introPara {
-    font-size: 2rem;
-    font-weight: 400;
-    letter-spacing: 1px;
-    margin-bottom: 0rem;
+#intro {
+  height: 100hv;
+  width: 100vw;
+  max-width: 75rem;
+  margin: 0 auto;
+  overflow: hidden;
+  position: relative;
+  animation: backwards;
+
 
 }
+
+.introContent {
+
+
+  font-size: 2rem;
+  font-weight: 700;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  color: rgb(12, 54, 87);
+}
+
+.hello {
+  font-size: 5rem;
+  font-weight: 500;
+}
+
+.introName {
+  font-size: 5rem;
+  color: rgb(10, 14, 78);
+}
+
+.introPara {
+  font-size: 2rem;
+  font-weight: 400;
+  letter-spacing: 1px;
+  margin-bottom: 0rem;
+
+}
+
 @media screen and (max-width: 840px) {
   #intro {
     flex-direction: column;
