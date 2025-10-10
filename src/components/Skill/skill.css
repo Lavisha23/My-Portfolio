@@ -1,0 +1,73 @@
+#skill {
+  display: flex;
+  color: white;
+  max-width: 75rem;
+  height: 100;
+  padding-top: 0%;
+  padding: 2rem;
+  flex-direction:column;
+  align-items: center;
+  justify-content: center;
+  max-width: 75rem;
+  position: relative;
+}
+.educ{
+  font-size: 3rem;
+  font-weight: 600;
+  align-items: center;
+  color: rgb(10, 14, 78);  
+}
+.skill{
+    font-weight: 300;
+}
+
+    /* makes all flex children same height */
+
+  
+
+
+.title {
+
+  color:rgb(10, 14, 78);
+  font-size: 3rem;
+  font-weight: 600;
+  max-width: 75rem;
+  padding-top: 2rem;
+  padding-bottom: 1rem;
+  
+  
+}
+.about {
+  
+    max-width:45;
+    
+    color:rgb(10, 14, 78);
+    padding-bottom:2rem;
+}
+.container {
+  display: flex;
+
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 2rem;
+  align-items: stretch;  /* makes all flex children same height */
+}
+
+.programlang, .webdev, .softwaretool ,.be,.sslc ,.pu{
+  flex: 1 1 250px;  /* grow/shrink, min width 250px */
+  max-width: 300px; /* max width */
+  min-height: 100px; /* ensures all boxes have same height */
+  padding: 1.5rem;
+  margin: 0;
+  align-items: center;
+  background-color: rgb(10, 14, 78);
+  text-align: left;
+  border-radius: 10px;
+  box-sizing: border-box;
+}
+
+
+
+
+
+

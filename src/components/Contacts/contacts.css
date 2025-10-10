@@ -1,0 +1,23 @@
+.cont {
+  display: flex;
+  justify-content: center;
+  gap: 2rem;
+  margin-top: 2rem;
+}
+h1{
+  color: rgb(10, 14, 78);
+  text-align: center;
+  font-size: 3rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+.cont a img, .cont a svg {
+  width: 40px;
+  height: 40px;
+  color:rgb(10, 14, 78); 
+  transition: transform 0.3s;
+}
+
+.cont a:hover img, .cont a:hover svg {
+  transform: scale(1.2);
+}
