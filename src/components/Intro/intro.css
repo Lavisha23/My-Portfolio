@@ -1,5 +1,6 @@
 #intro{
-   
+    height: 100hv;
+    width: 100vw;
     max-width: 75rem;
     margin: 0 auto;
     overflow: hidden;
@@ -9,9 +10,8 @@
     
   }
 .introContent{
-    height:500vh;
-    width: 200vh;
-    padding: 2rem;
+    
+    
     font-size: 2rem;
     font-weight: 700;
     display: flex;
